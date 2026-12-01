@@ -9,10 +9,12 @@ clusterGroup:
 
   namespaces:
     openshift-kueue-operator:
-      operatorGroup: false
+      operatorGroup: true
+      targetNamespaces: ""
 
     redhat-ods-operator:
-      operatorGroup: false
+      operatorGroup: true
+      targetNamespaces: ""
     
     team-inference:
       labels:
