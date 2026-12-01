@@ -8,8 +8,6 @@ clusterGroup:
     - ai-optimization
 
   namespaces:
-    redhat-ods-operator: {}
-
     openshift-kueue-operator: {}
 
     team-inference:
