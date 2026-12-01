@@ -8,6 +8,12 @@ clusterGroup:
     - ai-optimization
 
   namespaces:
+    openshift-kueue-operator:
+      operatorGroup: false
+
+    redhat-ods-operator:
+      operatorGroup: false
+    
     team-inference:
       labels:
         kubernetes.io/metadata.name: team-inference
