@@ -8,8 +8,6 @@ clusterGroup:
     - ai-optimization
 
   namespaces:
-    openshift-kueue-operator: {}
-
     team-inference:
       labels:
         kubernetes.io/metadata.name: team-inference
